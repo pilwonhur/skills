@@ -1,0 +1,3 @@
+[submodule "meeting-minutes"]
+	path = meeting-minutes
+	url = https://github.com/pilwonhur/meeting-minutes.git
