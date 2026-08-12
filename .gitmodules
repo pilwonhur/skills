@@ -1,3 +1,6 @@
 [submodule "meeting-minutes"]
 	path = meeting-minutes
 	url = https://github.com/pilwonhur/meeting-minutes.git
+[submodule "manuscript-eval-for-improvement"]
+	path = manuscript-eval-for-improvement
+	url = https://github.com/pilwonhur/manuscript-eval-for-improvement.git
